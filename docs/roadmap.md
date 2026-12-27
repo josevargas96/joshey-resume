@@ -8,44 +8,19 @@ Run stages one at a time, each in its own thread, with Jose's go-ahead between t
 
 ## Now
 
-### Stage 1: Side projects and X
-
-**Goal:** visitors can see the three side projects and find Jose on X.
-
-**Scope**
-- "Things I'm building" section right after Selected work, in the existing card style.
-- Three cards: Crew Trading, Jobbot, Colorful Babe. Colorful Babe links to https://colorfulbabe.com.
-- One page each for Crew Trading and Jobbot (what it does, why, how it looks), since both apps need a login.
-- X link (https://x.com/josheyxyz) in the new section and the footer.
-- Project facts added to the chat's copy of the resume in `worker/src/index.ts`.
-
-**Done when**
-- Jose has approved a sketch before the build, and the new wording before publishing.
-- Cards, pages and links work on phone and desktop, in light and dark mode.
-- Jobbot's page plays the demo video; Crew Trading's page has real screenshots.
-- Merged to main and live, the chat Worker redeployed, and the chat answers a question about each project.
-
-**Notes**
-- Crew Trading and Jobbot are temporary names. Use name-neutral page addresses (such as
-  `/projects/trading/` and `/projects/jobs/`) so a rename doesn't break links.
-- Build with the temporary names. Ask Jose before merging whether to publish with them or wait.
-- The Jobbot video is `jobbot-apply-from-phone.mp4` in the project library: 43 seconds, vertical
-  1080x1920, 8 MB, with sound. Sampled frames show only a made-up applicant and companies. It shows the
-  name "Jobbot", so it needs a new version after the rename. Don't autoplay it with sound.
-- Crew Trading screenshots don't exist yet. They need someone logged in to the app; keep account
-  details out of them. Describe it as signals in testing, with no profit or accuracy claims.
-- Jose picked the rows layout (over cards), approved the wording and asked for a menu link on 2026-12-27.
-- Built on `claude/project-thread-2tg6bp`. **Left:** Jose's Crew Trading screenshots (finished check, reasons
-  behind a call, check on a phone), the go-live decision on names, merge, then the Worker redeploy.
-- Crew Trading's row and page run without an image until the screenshots arrive: remove `build-plain` and
-  `project-plain` when adding them.
-- Jose revised the row wording, the Crew Trading decision and the chat notes on 2026-12-27. The "Explain the
-  misses" card is left out until he has tested the nightly review with real calls; when it returns, remove
-  `want-two` on `projects/trading/index.html` so the cards go back to three columns.
-- The video on the site is a 2 MB copy without its silent audio track. The Jobbot row image doesn't show the name.
-- Existing page copy is final. Add new copy; don't rewrite what's there. `DESIGN.md` is the visual authority.
+Nothing running. Stage 2 can start when Jose gives the go-ahead.
 
 ## Next
+
+### Stage 1 follow-up: Crew Trading screenshots
+
+**Waiting on Jose:** three screenshots with account details cropped out (a finished check, the reasons behind a
+call, a check on a phone). The row and page run as text only until then.
+
+- Add them to the homepage row and `/projects/trading/`, and remove `build-plain` and `project-plain`.
+- The "Explain the misses" card is left out until Jose has tested the nightly review with real calls. When it
+  returns, remove `want-two` on that page so the cards go back to three columns.
+- Describe the app as signals in testing, with no profit or accuracy claims.
 
 ### Stage 2: Password page
 
@@ -81,8 +56,8 @@ Run stages one at a time, each in its own thread, with Jose's go-ahead between t
 
 ## Ideas
 
-- Final names for Crew Trading and Jobbot (2026-12-27). Once chosen: update cards, pages, chat and the Jobbot video.
-
+- Final names for Crew Trading and Jobbot (2026-12-27). Once chosen: update rows, pages, chat and the Jobbot
+  video, which shows the old name. Page addresses don't use the names, so they stay the same.
 - Change the contact email shown on the site (2026-12-27). Jose might; no new address yet. It is in the page, the
   project pages, the chat's error message and `worker/src/index.ts`.
 - Rework the project wording later (2026-12-27). Jose is happy with it as a starting point.
@@ -90,3 +65,6 @@ Run stages one at a time, each in its own thread, with Jose's go-ahead between t
 ## Done
 
 - 2026-12-27: Planned the side projects, X link and password-protected case study.
+- 2026-12-27: Side projects section, project pages, X links and chat notes went live
+  ([PR 50](https://github.com/josevargas96/joshey-resume/pull/50)). Published with the temporary names.
+  Project facts live in both the pages and `worker/src/index.ts`; merging doesn't update the chat, so redeploy it too.
