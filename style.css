@@ -537,6 +537,7 @@ ul.want { list-style: none; }
    LOOKING FOR
    ============================================================ */
 .want { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.want-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .want-col { padding: 26px; }
 .want-col h3 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px; }
 .want-col p { color: var(--ink-soft); line-height: 1.65; font-size: 0.98rem; }

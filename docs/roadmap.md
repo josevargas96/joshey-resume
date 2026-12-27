@@ -39,6 +39,9 @@ Run stages one at a time, each in its own thread, with Jose's go-ahead between t
   behind a call, check on a phone), the go-live decision on names, merge, then the Worker redeploy.
 - Crew Trading's row and page run without an image until the screenshots arrive: remove `build-plain` and
   `project-plain` when adding them.
+- Jose revised the row wording, the Crew Trading decision and the chat notes on 2026-12-27. The "Explain the
+  misses" card is left out until he has tested the nightly review with real calls; when it returns, remove
+  `want-two` on `projects/trading/index.html` so the cards go back to three columns.
 - The video on the site is a 2 MB copy without its silent audio track. The Jobbot row image doesn't show the name.
 - Existing page copy is final. Add new copy; don't rewrite what's there. `DESIGN.md` is the visual authority.
 
