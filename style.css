@@ -412,6 +412,10 @@ section { padding: 88px 0 0; }
 .project .beats { gap: 20px; }
 .project-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 24px; background: var(--surface); }
 .project-video figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--ink-faint); }
+.shots { display: grid; gap: 40px; }
+.shot a { display: block; border-radius: 20px; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 20px; }
+.shot figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--ink-faint); }
 ul.want { list-style: none; }
 
 /* ============================================================
