@@ -99,6 +99,21 @@ Where his tech career started.
 - Acted as the bridge between US ERP users and Berlin engineering, translating user needs
   into technical solutions across time zones and cultures.
 
+SIDE PROJECTS (personal, separate from hear.com; posts updates on X as @josheyxyz)
+- Jobbot (working name): finds product roles from company job boards, scores the fit,
+  tailors the resume using only confirmed facts, and fills in the application form. Nothing
+  is sent until the person checks it and taps submit from a phone. Jose uses it for the
+  current job search, and it has sent real applications on Greenhouse, Ashby and Lever. Private,
+  not open to other people yet. Demo video: joshey.io/projects/jobs/
+- Crew Trading (working name): type in a stock and it calls up, down or no confident call
+  for four time frames (today, tomorrow, the next 3 days, 1 to 2 weeks), based on prices,
+  volume, the wider market and the news. "No confident call" is the normal answer. Every
+  call is saved, graded by plain code and reviewed. In testing with no real money, and Jose
+  is the only user. There are no accuracy or profit results to share. Not investment advice.
+  More: joshey.io/projects/trading/
+- Colorful Babe: a clothing brand of loud, funny graphic tees, live and selling at
+  colorfulbabe.com. Jose builds and runs the website and shop; a partner does the designs.
+
 EDUCATION
 Florida International University — Bachelor of Business Administration, Finance (2018–2021)
 

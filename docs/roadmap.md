@@ -34,6 +34,12 @@ Run stages one at a time, each in its own thread, with Jose's go-ahead between t
   name "Jobbot", so it needs a new version after the rename. Don't autoplay it with sound.
 - Crew Trading screenshots don't exist yet. They need someone logged in to the app; keep account
   details out of them. Describe it as signals in testing, with no profit or accuracy claims.
+- Jose picked the rows layout (over cards), approved the wording and asked for a menu link on 2026-12-27.
+- Built on `claude/project-thread-2tg6bp`. **Left:** Jose's Crew Trading screenshots (finished check, reasons
+  behind a call, check on a phone), the go-live decision on names, merge, then the Worker redeploy.
+- Crew Trading's row and page run without an image until the screenshots arrive: remove `build-plain` and
+  `project-plain` when adding them.
+- The video on the site is a 2 MB copy without its silent audio track. The Jobbot row image doesn't show the name.
 - Existing page copy is final. Add new copy; don't rewrite what's there. `DESIGN.md` is the visual authority.
 
 ## Next
@@ -73,6 +79,10 @@ Run stages one at a time, each in its own thread, with Jose's go-ahead between t
 ## Ideas
 
 - Final names for Crew Trading and Jobbot (2026-12-27). Once chosen: update cards, pages, chat and the Jobbot video.
+
+- Change the contact email shown on the site (2026-12-27). Jose might; no new address yet. It is in the page, the
+  project pages, the chat's error message and `worker/src/index.ts`.
+- Rework the project wording later (2026-12-27). Jose is happy with it as a starting point.
 
 ## Done
 

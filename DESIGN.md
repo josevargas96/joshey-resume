@@ -228,6 +228,8 @@ A single centered column, 1120px max, with 32px side gutters (20px under 640px).
 - **Metrics:** four equal tiles with 16px gaps; two columns under 900px.
 - **Selected work timeline:** each role is a 220px meta column plus a fluid card column, 48px apart, separated by hairlines. The role meta (title, company, dates) is sticky 28px from the top so it stays in view while that role's cards scroll. Under 900px it becomes one inline line separated by middle dots, and stops sticking.
 - **Case-study beats:** an 88px label column beside the text; stacked under 640px.
+- **Things I'm building:** the same timeline grid as Selected work. Each project has its name and status in the meta column, and a card with one summary, a blue text link and a 300px image on the right. The image moves above the text under 640px. A project without an image runs as text only.
+- **Project pages** (`projects/*/`): text left (back link, name, one-line lede, Problem / Decision / Today beats) and a 320px portrait video right with 24px corners; one column under 900px. Three small cards follow.
 - **Looking for:** three equal cards; one column under 900px. **Toolkit:** two columns with 32px / 48px gaps; one column under 640px.
 - **Spacing rhythm:** 8, 16, 24, 32, 48 for gaps and padding; 88 between sections.
 - **Print:** navigation, buttons, portrait, the Ask section, expand buttons, and the footer action row are hidden; collapsed panels print open; sticky meta goes static; every color token is overridden to black, white, and grey (#000, #222, #555, #ccc). Those print values are print-only and are not part of the palette.
@@ -292,7 +294,7 @@ Confident and quiet at once: one filled blue action, everything else outlined wh
 - **Disabled:** the send button drops to 45% opacity while busy.
 
 ### Navigation
-Name on the left in 700 ink; Work / About / Ask on the right as 40px-tall ink-soft links with 8px radius. Hover fills Cool Surface and darkens to ink. No sticky header, no hamburger; the links tighten their padding on phones.
+Name on the left in 700 ink; Work / About / Ask / Building on the right as 40px-tall ink-soft links with 8px radius. Hover fills Cool Surface and darkens to ink. No sticky header, no hamburger; the links tighten their padding on phones.
 
 ### Ask Chat Panel (signature)
 A Cool Surface panel (24px radius) with a section head, a lede, suggestion pills, the thread, the composer, and a faint note. Bubbles cap at 85% width (full width on phones). Jose's bubbles are paper with a hairline; the visitor's are blue with on-blue text. A typing state shows three faint dots blinking in sequence. An error turns the bubble border dashed and the text ink-soft, and offers an inline blue underlined "Try again" button followed by an email fallback.
@@ -301,7 +303,7 @@ A Cool Surface panel (24px radius) with a section head, a lede, suggestion pills
 A white card with a title, then a definition list of Problem / Decision / Outcome with blue labels in a left column, then a row of result chips. Lighter roles show a one-line summary in ink and put the full study behind the expand button, separated by a hairline when open.
 
 ### Footer Card
-A white card holding a large headline-voice call to action with the email as a blue link (2px underline at 35% blue, full blue on hover), a secondary "Copy email" button with a polite live status, and LinkedIn / GitHub links styled like nav links. A centered faint colophon sits below.
+A white card holding a large headline-voice call to action with the email as a blue link (2px underline at 35% blue, full blue on hover), a secondary "Copy email" button with a polite live status, and LinkedIn / GitHub / X links styled like nav links. A centered faint colophon sits below.
 
 ## Do's and Don'ts
 
