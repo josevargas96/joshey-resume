@@ -365,6 +365,56 @@ section { padding: 88px 0 0; }
 }
 
 /* ============================================================
+   BUILDING — project rows on the timeline grid, plus project pages
+   ============================================================ */
+.section-head .meta a { color: var(--accent); font-weight: 600; }
+
+.go {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+}
+.go:hover { text-decoration: underline; }
+
+.build { display: grid; grid-template-columns: minmax(0, 1fr) 300px; overflow: hidden; }
+.build-plain { grid-template-columns: minmax(0, 1fr); }   /* no image yet: no empty slot */
+.build-text { padding: 30px 32px 20px; }
+.build-text .go { margin-top: 12px; }
+.build img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+    object-fit: cover;
+    object-position: 50% 0;
+    border-left: 1px solid var(--line);
+}
+
+.project {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 72px;
+    align-items: start;
+    padding-top: 40px;
+}
+.project-plain { grid-template-columns: minmax(0, 1fr); }
+.project h1 {
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.045em;
+    margin: 8px 0 20px;
+}
+.project .thesis { margin-bottom: 32px; }
+.project .beats { gap: 20px; }
+.project-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 24px; background: var(--surface); }
+.project-video figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--ink-faint); }
+ul.want { list-style: none; }
+
+/* ============================================================
    ASK
    ============================================================ */
 .ask {
@@ -487,6 +537,7 @@ section { padding: 88px 0 0; }
    LOOKING FOR
    ============================================================ */
 .want { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.want-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .want-col { padding: 26px; }
 .want-col h3 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 10px; }
 .want-col p { color: var(--ink-soft); line-height: 1.65; font-size: 0.98rem; }
@@ -563,6 +614,9 @@ footer { padding-top: 96px; padding-bottom: 48px; }
     .role-meta .co::before, .role-meta .when::before { content: ' · '; color: var(--ink-faint); }
 
     .want { grid-template-columns: 1fr; }
+
+    .project { grid-template-columns: 1fr; gap: 40px; padding-top: 16px; }
+    .project-video { max-width: 320px; }
 }
 
 @media (max-width: 640px) {
@@ -578,6 +632,10 @@ footer { padding-top: 96px; padding-bottom: 48px; }
     .study { padding: 22px 20px; }
     .beat { grid-template-columns: 1fr; gap: 4px; }
 
+    .build { grid-template-columns: 1fr; }
+    .build-text { padding: 22px 20px 12px; }
+    .build img { order: -1; height: auto; min-height: 0; aspect-ratio: 16 / 10; border-left: none; border-bottom: 1px solid var(--line); }
+
     .ask { padding: 28px 20px; border-radius: 20px; margin: 0 -8px; }
     .turn { max-width: 100%; }
 
@@ -586,15 +644,22 @@ footer { padding-top: 96px; padding-bottom: 48px; }
     .foot-links { margin-left: 0; }
 }
 
+/* Four menu links beside the name: tighten so the name stays on one line. */
+@media (max-width: 389px) {
+    .nav ul { gap: 0; }
+    .nav ul a { padding: 0 5px; }
+}
+
 /* ============================================================
    PRINT
    ============================================================ */
 @media print {
     /* every colour token is overridden, or a dark-mode value leaks onto white paper */
     :root { --bg: #fff; --surface: #fff; --ink: #000; --ink-soft: #222; --ink-faint: #555; --line: #ccc; --accent: #000; --accent-tint: #fff; --accent-strong: #000; --accent-ink: #fff; --green: #000; }
-    .nav, .cta-row, .portrait, .ask-wrap, .more, .foot-row { display: none; }
+    .nav, .cta-row, .portrait, .ask-wrap, .more, .foot-row, .go, .build img, .project-video { display: none; }
     .also[hidden], .expand[hidden] { display: block !important; }
     .role-sticky { position: static; }
+    .build { grid-template-columns: 1fr; }
     .study, .role { break-inside: avoid; }
     .card, .metric { border: 1px solid #ccc; }
     section { padding-top: 24pt; }

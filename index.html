@@ -34,6 +34,7 @@
     <li><a href="#work">Work</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#ask">Ask</a></li>
+    <li><a href="#building">Building</a></li>
   </ul>
 </nav>
 
@@ -213,6 +214,67 @@
   </article>
 </section>
 
+<!-- ============================ BUILDING ============================ -->
+<section class="wrap" id="building" aria-labelledby="building-h">
+  <div class="section-head">
+    <h2 id="building-h">Things I'm building</h2>
+    <span class="meta">Updates on X: <a href="https://x.com/josheyxyz" target="_blank" rel="noopener">@josheyxyz</a></span>
+  </div>
+
+  <article class="role">
+    <div class="role-meta">
+      <div class="role-sticky">
+        <h3 class="title">Jobbot</h3>
+        <span class="when">In use, private for now</span>
+      </div>
+    </div>
+    <div class="role-body">
+      <div class="card build">
+        <div class="build-text">
+          <p class="summary">Finds product roles that fit me, tailors my resume and fills in the application. I check it all and tap submit from my phone, because applying for a job shouldn't feel like doing my taxes.</p>
+          <a class="go" href="/projects/jobs/">Watch me apply from my phone</a>
+        </div>
+        <img src="projects/jobs/preview.jpg" alt="Jobbot on a phone, listing matching product roles with a fit score and salary range" width="960" height="720" loading="lazy">
+      </div>
+    </div>
+  </article>
+
+  <article class="role">
+    <div class="role-meta">
+      <div class="role-sticky">
+        <h3 class="title">Crew Trading</h3>
+        <span class="when">In testing, no real money</span>
+      </div>
+    </div>
+    <div class="role-body">
+      <div class="card build build-plain">
+        <div class="build-text">
+          <p class="summary">Type in a stock and it calls up, down or no confident call (its favorite answer) for four time frames. Every call gets graded, so it can't hide its misses.</p>
+          <a class="go" href="/projects/trading/">See how it works</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="role">
+    <div class="role-meta">
+      <div class="role-sticky">
+        <h3 class="title">Colorful Babe</h3>
+        <span class="when">Live and selling</span>
+      </div>
+    </div>
+    <div class="role-body">
+      <div class="card build">
+        <div class="build-text">
+          <p class="summary">My partner Aria's brand of loud, funny graphic tees, tanks and hats. She designs everything. I built the website and handle the tech, so if a button breaks, that one's on me.</p>
+          <a class="go" href="https://colorfulbabe.com" target="_blank" rel="noopener">Visit colorfulbabe.com</a>
+        </div>
+        <img src="projects/colorful-babe.jpg" alt="Colorful Babe homepage: two women in graphic tees beside the words New drops" width="960" height="720" loading="lazy">
+      </div>
+    </div>
+  </article>
+</section>
+
 <!-- ============================ ASK ============================ -->
 <section class="wrap ask-wrap" id="ask" aria-labelledby="ask-h">
   <div class="ask">
@@ -298,6 +360,7 @@
       <div class="foot-links">
         <a href="https://www.linkedin.com/in/jose-vargas-851703151/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/josevargas96" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/josheyxyz" target="_blank" rel="noopener">X</a>
       </div>
     </div>
   </div>
@@ -322,7 +385,7 @@ document.querySelectorAll('.more').forEach(btn => {
 });
 
 /* ---------- outbound link tracking ---------- */
-document.querySelectorAll('.foot-links a, .cta-row a, .foot-cta a').forEach(a => {
+document.querySelectorAll('.foot-links a, .cta-row a, .foot-cta a, #building a').forEach(a => {
   a.addEventListener('click', () => gtag('event', 'cta_click', { label: a.textContent.trim() }));
 });
 
