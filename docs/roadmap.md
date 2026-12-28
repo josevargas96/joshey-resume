@@ -12,17 +12,6 @@ Nothing running. Stage 2 can start when Jose gives the go-ahead.
 
 ## Next
 
-### Stage 1 follow-up: Crew Trading screenshots
-
-In [PR 51](https://github.com/josevargas96/joshey-resume/pull/51), waiting for Jose's review: the check page, a full
-SPY check and the daily watchlist table on `/projects/trading/` (`.shot` figures), with a phone view of the SPY check
-beside the intro. The homepage row stays text only (`build-plain`).
-
-- The watchlist table is scored by rules alone; the check is the AI's. Keep their captions apart.
-- The "Explain the misses" card is left out until Jose has tested the nightly review with real calls. When it
-  returns, remove `want-two` on that page so the cards go back to three columns.
-- Describe the app as signals in testing, with no profit or accuracy claims.
-
 ### Stage 2: Password page
 
 **Goal:** a private place for case studies that only people with a password can open.
@@ -61,6 +50,9 @@ beside the intro. The homepage row stays text only (`build-plain`).
   video, which shows the old name. Page addresses don't use the names, so they stay the same.
 - Change the contact email shown on the site (2026-12-27). Jose might; no new address yet. It is in the page, the
   project pages, the chat's error message and `worker/src/index.ts`.
+- Bring back the "Explain the misses" card and add the picture of the page that explains hits and misses
+  (2026-12-27). Waits until Jose has tested the nightly review with real calls. Then remove `want-two` on
+  `projects/trading/index.html` so the cards go back to three columns.
 - Rework the project wording later (2026-12-27). Jose is happy with it as a starting point.
 
 ## Done
@@ -69,3 +61,6 @@ beside the intro. The homepage row stays text only (`build-plain`).
 - 2026-12-27: Side projects section, project pages, X links and chat notes went live
   ([PR 50](https://github.com/josevargas96/joshey-resume/pull/50)). Published with the temporary names.
   Project facts live in both the pages and `worker/src/index.ts`; merging doesn't update the chat, so redeploy it too.
+- 2026-12-27: Four Crew Trading screenshots went live ([PR 51](https://github.com/josevargas96/joshey-resume/pull/51)).
+  The watchlist table is scored by rules alone and the check is the AI's, so their captions differ. Keep describing
+  the app as signals in testing, with no profit or accuracy claims. The homepage row is still text only.
