@@ -15,9 +15,8 @@ Nothing running. Stage 2 can start when Jose gives the go-ahead.
 ### Stage 1 follow-up: Crew Trading screenshots
 
 In [PR 51](https://github.com/josevargas96/joshey-resume/pull/51), waiting for Jose's review: the check page, a full
-SPY check and the daily watchlist table on `/projects/trading/` (`.shot` figures). No phone shot for now, because the
-app's "Why" column gets cut off on a phone. The homepage row stays text only (`build-plain`), and so does the page intro
-(`project-plain`).
+SPY check and the daily watchlist table on `/projects/trading/` (`.shot` figures), with a phone view of the SPY check
+beside the intro. The homepage row stays text only (`build-plain`).
 
 - The watchlist table is scored by rules alone; the check is the AI's. Keep their captions apart.
 - The "Explain the misses" card is left out until Jose has tested the nightly review with real calls. When it
